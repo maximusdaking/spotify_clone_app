@@ -1,0 +1,10 @@
+# Spotify Clone Application Requirements
+
+# Image processing library
+Pillow>=9.0.0
+
+# Note: tkinter is usually included with Python
+# If not available, install python3-tk:
+# Ubuntu/Debian: sudo apt-get install python3-tk
+# macOS: Comes with Python
+# Windows: Comes with Python
